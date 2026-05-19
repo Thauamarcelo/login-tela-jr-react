@@ -1,15 +1,18 @@
-# fernandev
+# 🔐 Login Form Challenge
 
-## React Interview Challenge #02
+Formulário de login desenvolvido como parte do desafio React, implementando validações e integração com API.
 
-E aí dev, tudo bem? Trouxe pra você mais um desafio de entrevista para que você possa treinar em casa e aprimorar suas habilidades.
+## 🎯 Funcionalidades
 
-Dessa vez temos um formulário de login incompleto e a sua missão é finalizar ele para a sua equipe.
+- ✅ Validação de email (não pode estar vazio)
+- ✅ Validação de senha (mínimo 6 caracteres)
+- ✅ Botão desabilitado enquanto o login está em andamento
+- ✅ Exibição de mensagens de erro
+- ✅ Alerta de sucesso ao logar
+- ✅ Chamada à função `login()` importada
 
-Preste bem atenção às instruções dentro do arquivo App.jsx e bora codar!
+## 🛠️ Tecnologias
 
-**Se você curtir esse conteúdo, deixa uma STAR aí nesse repo,** porque isso me motiva a trazer mais conteúdos desse gênero.
-
-## Resolução do desafio
-
-https://youtu.be/NAtf3T9gG7s
+- React 18+
+- JavaScript (ES6+)
+- CSS (index.css)
